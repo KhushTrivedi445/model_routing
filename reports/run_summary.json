@@ -1,0 +1,22 @@
+{
+  "ledger": {
+    "units_spent": 535,
+    "cheap_total": 115,
+    "expensive_total": 21,
+    "failed_calls": 838,
+    "elapsed_seconds": 476.2970000000005,
+    "budget": 2100,
+    "remaining": 1565
+  },
+  "units_spent": 535,
+  "elapsed_seconds": 476.2970000000005,
+  "route_counts": {
+    "agree": 113,
+    "cheap_failed_rules": 164,
+    "escalated": 21,
+    "rules_preferred": 2
+  },
+  "escalations_used": 21,
+  "total_documents": 300,
+  "is_dry_run": false
+}

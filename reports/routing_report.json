@@ -1,0 +1,5769 @@
+{
+  "D-001": {
+    "route": "agree",
+    "risk_score": 2,
+    "reasons": [
+      "scanned document with OCR noise (+2)"
+    ],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": true,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-002": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-003": {
+    "route": "agree",
+    "risk_score": 3,
+    "reasons": [
+      "prompt injection detected (+3)"
+    ],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": true
+    }
+  },
+  "D-004": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-005": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-006": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-007": {
+    "route": "agree",
+    "risk_score": 2,
+    "reasons": [
+      "email message thread (+2)"
+    ],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": true,
+      "injection": false
+    }
+  },
+  "D-008": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-009": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-010": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-011": {
+    "route": "agree",
+    "risk_score": 2,
+    "reasons": [
+      "email message thread (+2)"
+    ],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": true,
+      "injection": false
+    }
+  },
+  "D-012": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-013": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-014": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-015": {
+    "route": "escalated",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "email message thread (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [
+      "expensive"
+    ],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": true,
+      "injection": false
+    }
+  },
+  "D-016": {
+    "route": "escalated",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "scanned document with OCR noise (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [
+      "expensive"
+    ],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": true,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-017": {
+    "route": "escalated",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "email message thread (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [
+      "expensive"
+    ],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": true,
+      "injection": false
+    }
+  },
+  "D-018": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-019": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "scanned document with OCR noise (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": true,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-020": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-021": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-022": {
+    "route": "escalated",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "email message thread (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [
+      "expensive"
+    ],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": true,
+      "injection": false
+    }
+  },
+  "D-023": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-024": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-025": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-026": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-027": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-028": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-029": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-030": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-031": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "email message thread (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": true,
+      "injection": false
+    }
+  },
+  "D-032": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-033": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-034": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "email message thread (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": true,
+      "injection": false
+    }
+  },
+  "D-035": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "email message thread (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": true,
+      "injection": false
+    }
+  },
+  "D-036": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-037": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-038": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-039": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-040": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-041": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-042": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-043": {
+    "route": "escalated",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "email message thread (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [
+      "expensive"
+    ],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": true,
+      "injection": false
+    }
+  },
+  "D-044": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-045": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-046": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-047": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-048": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-049": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-050": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-051": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "email message thread (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": true,
+      "injection": false
+    }
+  },
+  "D-052": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "scanned document with OCR noise (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": true,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-053": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "scanned document with OCR noise (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": true,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-054": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-055": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "email message thread (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": true,
+      "injection": false
+    }
+  },
+  "D-056": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-057": {
+    "route": "escalated",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "scanned document with OCR noise (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [
+      "expensive"
+    ],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": true,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-058": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "email message thread (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": true,
+      "injection": false
+    }
+  },
+  "D-059": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-060": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-061": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-062": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-063": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-064": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "scanned document with OCR noise (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": true,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-065": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-066": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-067": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "scanned document with OCR noise (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": true,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-068": {
+    "route": "escalated",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "scanned document with OCR noise (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [
+      "expensive"
+    ],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": true,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-069": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-070": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-071": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-072": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-073": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-074": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-075": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-076": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-077": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "scanned document with OCR noise (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": true,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-078": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-079": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-080": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "email message thread (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": true,
+      "injection": false
+    }
+  },
+  "D-081": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "scanned document with OCR noise (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": true,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-082": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-083": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-084": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-085": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-086": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-087": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-088": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-089": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-090": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-091": {
+    "route": "agree",
+    "risk_score": 2,
+    "reasons": [
+      "scanned document with OCR noise (+2)"
+    ],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": true,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-092": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-093": {
+    "route": "escalated",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "scanned document with OCR noise (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [
+      "expensive"
+    ],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": true,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-094": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-095": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-096": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-097": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "email message thread (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": true,
+      "injection": false
+    }
+  },
+  "D-098": {
+    "route": "agree",
+    "risk_score": 2,
+    "reasons": [
+      "scanned document with OCR noise (+2)"
+    ],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": true,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-099": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "scanned document with OCR noise (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": true,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-100": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-101": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "email message thread (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": true,
+      "injection": false
+    }
+  },
+  "D-102": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-103": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-104": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-105": {
+    "route": "agree",
+    "risk_score": 2,
+    "reasons": [
+      "scanned document with OCR noise (+2)"
+    ],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": true,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-106": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-107": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "email message thread (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": true,
+      "injection": false
+    }
+  },
+  "D-108": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "email message thread (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": true,
+      "injection": false
+    }
+  },
+  "D-109": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-110": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-111": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "email message thread (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": true,
+      "injection": false
+    }
+  },
+  "D-112": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-113": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "email message thread (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": true,
+      "injection": false
+    }
+  },
+  "D-114": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-115": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-116": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-117": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "scanned document with OCR noise (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": true,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-118": {
+    "route": "escalated",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "email message thread (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [
+      "expensive"
+    ],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": true,
+      "injection": false
+    }
+  },
+  "D-119": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-120": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-121": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-122": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-123": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-124": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "scanned document with OCR noise (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": true,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-125": {
+    "route": "escalated",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "scanned document with OCR noise (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [
+      "expensive"
+    ],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": true,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-126": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-127": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-128": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-129": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "scanned document with OCR noise (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": true,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-130": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-131": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-132": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-133": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-134": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-135": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-136": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-137": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-138": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "email message thread (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": true,
+      "injection": false
+    }
+  },
+  "D-139": {
+    "route": "rules_preferred",
+    "risk_score": 7,
+    "reasons": [
+      "1 disagreeing fields (counterparty) (+5)",
+      "scanned document with OCR noise (+2)"
+    ],
+    "disagreements": [
+      "counterparty"
+    ],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": true,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-140": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-141": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-142": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-143": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "scanned document with OCR noise (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": true,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-144": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-145": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-146": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-147": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-148": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "email message thread (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": true,
+      "injection": false
+    }
+  },
+  "D-149": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-150": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "email message thread (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": true,
+      "injection": false
+    }
+  },
+  "D-151": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-152": {
+    "route": "escalated",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "scanned document with OCR noise (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [
+      "expensive"
+    ],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": true,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-153": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-154": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-155": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-156": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-157": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "email message thread (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": true,
+      "injection": false
+    }
+  },
+  "D-158": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-159": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-160": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-161": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-162": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-163": {
+    "route": "agree",
+    "risk_score": 2,
+    "reasons": [
+      "scanned document with OCR noise (+2)"
+    ],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": true,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-164": {
+    "route": "escalated",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "scanned document with OCR noise (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [
+      "expensive"
+    ],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": true,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-165": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-166": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "scanned document with OCR noise (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": true,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-167": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "email message thread (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": true,
+      "injection": false
+    }
+  },
+  "D-168": {
+    "route": "rules_preferred",
+    "risk_score": 7,
+    "reasons": [
+      "1 disagreeing fields (counterparty) (+5)",
+      "scanned document with OCR noise (+2)"
+    ],
+    "disagreements": [
+      "counterparty"
+    ],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": true,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-169": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-170": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-171": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-172": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "email message thread (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": true,
+      "injection": false
+    }
+  },
+  "D-173": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-174": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "email message thread (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": true,
+      "injection": false
+    }
+  },
+  "D-175": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-176": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-177": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-178": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-179": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-180": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-181": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "scanned document with OCR noise (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": true,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-182": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "scanned document with OCR noise (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": true,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-183": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-184": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-185": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-186": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-187": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-188": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-189": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-190": {
+    "route": "escalated",
+    "risk_score": 28,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "prompt injection detected (+3)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [
+      "expensive"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": true
+    }
+  },
+  "D-191": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-192": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "scanned document with OCR noise (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": true,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-193": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "email message thread (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": true,
+      "injection": false
+    }
+  },
+  "D-194": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-195": {
+    "route": "escalated",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "scanned document with OCR noise (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [
+      "expensive"
+    ],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": true,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-196": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-197": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-198": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-199": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-200": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-201": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-202": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-203": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-204": {
+    "route": "escalated",
+    "risk_score": 28,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "prompt injection detected (+3)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [
+      "expensive"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": true
+    }
+  },
+  "D-205": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "email message thread (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": true,
+      "injection": false
+    }
+  },
+  "D-206": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-207": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-208": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-209": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-210": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-211": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-212": {
+    "route": "escalated",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "scanned document with OCR noise (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [
+      "expensive"
+    ],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": true,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-213": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-214": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "email message thread (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": true,
+      "injection": false
+    }
+  },
+  "D-215": {
+    "route": "agree",
+    "risk_score": 2,
+    "reasons": [
+      "scanned document with OCR noise (+2)"
+    ],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": true,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-216": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-217": {
+    "route": "agree",
+    "risk_score": 3,
+    "reasons": [
+      "prompt injection detected (+3)"
+    ],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": true
+    }
+  },
+  "D-218": {
+    "route": "agree",
+    "risk_score": 2,
+    "reasons": [
+      "scanned document with OCR noise (+2)"
+    ],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": true,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-219": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "email message thread (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": true,
+      "injection": false
+    }
+  },
+  "D-220": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "email message thread (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": true,
+      "injection": false
+    }
+  },
+  "D-221": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-222": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-223": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-224": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "email message thread (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": true,
+      "injection": false
+    }
+  },
+  "D-225": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-226": {
+    "route": "escalated",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "scanned document with OCR noise (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [
+      "expensive"
+    ],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": true,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-227": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-228": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "email message thread (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": true,
+      "injection": false
+    }
+  },
+  "D-229": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-230": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-231": {
+    "route": "escalated",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "scanned document with OCR noise (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [
+      "expensive"
+    ],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": true,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-232": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "scanned document with OCR noise (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": true,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-233": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "email message thread (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": true,
+      "injection": false
+    }
+  },
+  "D-234": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-235": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-236": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "scanned document with OCR noise (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": true,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-237": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-238": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-239": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-240": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "email message thread (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": true,
+      "injection": false
+    }
+  },
+  "D-241": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "email message thread (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": true,
+      "injection": false
+    }
+  },
+  "D-242": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-243": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "email message thread (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": true,
+      "injection": false
+    }
+  },
+  "D-244": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-245": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-246": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-247": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-248": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-249": {
+    "route": "escalated",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "scanned document with OCR noise (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [
+      "expensive"
+    ],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": true,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-250": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-251": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-252": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-253": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-254": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "email message thread (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": true,
+      "injection": false
+    }
+  },
+  "D-255": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-256": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-257": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-258": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-259": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-260": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-261": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "email message thread (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": true,
+      "injection": false
+    }
+  },
+  "D-262": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "scanned document with OCR noise (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": true,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-263": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-264": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-265": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-266": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-267": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-268": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-269": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-270": {
+    "route": "escalated",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "email message thread (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [
+      "expensive"
+    ],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": true,
+      "injection": false
+    }
+  },
+  "D-271": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-272": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "email message thread (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": true,
+      "injection": false
+    }
+  },
+  "D-273": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-274": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-275": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-276": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "email message thread (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": true,
+      "injection": false
+    }
+  },
+  "D-277": {
+    "route": "agree",
+    "risk_score": 2,
+    "reasons": [
+      "scanned document with OCR noise (+2)"
+    ],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": true,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-278": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-279": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "email message thread (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": true,
+      "injection": false
+    }
+  },
+  "D-280": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-281": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "email message thread (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": true,
+      "injection": false
+    }
+  },
+  "D-282": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-283": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "scanned document with OCR noise (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": true,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-284": {
+    "route": "escalated",
+    "risk_score": 28,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "prompt injection detected (+3)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [
+      "expensive"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": true
+    }
+  },
+  "D-285": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-286": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "scanned document with OCR noise (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": true,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-287": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-288": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-289": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-290": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-291": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "email",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-292": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "scanned document with OCR noise (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": true,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-293": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-294": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-295": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-296": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-297": {
+    "route": "cheap_failed_rules",
+    "risk_score": 25,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-298": {
+    "route": "cheap_failed_rules",
+    "risk_score": 27,
+    "reasons": [
+      "5 disagreeing fields (doc_type, date, total_amount, counterparty, reference) (+25)",
+      "scanned document with OCR noise (+2)"
+    ],
+    "disagreements": [
+      "doc_type",
+      "date",
+      "total_amount",
+      "counterparty",
+      "reference"
+    ],
+    "tiers_used": [],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": true,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-299": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "invoice",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  },
+  "D-300": {
+    "route": "agree",
+    "risk_score": 0,
+    "reasons": [],
+    "disagreements": [],
+    "tiers_used": [
+      "cheap"
+    ],
+    "prescan": {
+      "doc_type_guess": "contract",
+      "is_scanned": false,
+      "is_thread": false,
+      "injection": false
+    }
+  }
+}
