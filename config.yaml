@@ -1,0 +1,13 @@
+cheap:
+  model: openai/gpt-oss-20b
+  cost_units: 1
+
+expensive:
+  model: openai/gpt-oss-120b
+  cost_units: 20
+
+budget_units: 2100
+safety_cap_units: 1900
+max_concurrency: 6
+time_limit_sec: 600
+max_escalations: 75
